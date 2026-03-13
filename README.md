@@ -1,4 +1,4 @@
-# OMS
+# Order Management
 
 An **order management system** designed for a company that produces advertising materials such as nameplates, diplomas, plexiglass signs, letters, and statuettes. The application streamlines the entire order fulfillment process from initial valuation to final shipment. It facilitates collaboration between sales, graphics, and production departments by providing real-time order tracking, status updates, and communication tools. The system validates entered data and reduces the number of manual activities required for order processing.
 
